@@ -1,0 +1,10 @@
+{
+  "simplestories.sol": {
+    "__sources__": {
+      "simplestories.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.30; // Ini versi solidity\r\n\r\ncontract SimpleStorage {\r\n\r\n}\r\n\r\ncontract simplestorage {\r\n    \r\n}",
+        "file": "simplestories.sol"
+      }
+    }
+  }
+}
